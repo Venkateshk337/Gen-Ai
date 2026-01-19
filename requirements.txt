@@ -2,4 +2,7 @@ streamlit
 pillow
 pytesseract
 openai
+python-dotenv
 langchain
+langchain-openai
+langchain-community
